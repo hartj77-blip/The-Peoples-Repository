@@ -32,6 +32,10 @@ Two warnings apply to everything below:
 - **Individual items can differ from the site's general rule.** A museum's CC0 images can be next to a photographer's copyrighted loan. Check the licence label on the specific item.
 - **Other rights can still apply.** A public domain photograph of a person can still raise privacy or publicity rights. A public domain painting of a trademark can still involve the trademark. Copyright is only one limit.
 
+## How this list was checked
+
+The licence and limit notes were checked in December 2026, in two ways. Terms I read on the site's own pages are the Project Gutenberg permissions page, NASA's media guidelines, the Rijksmuseum data policy, the PMC Open Access Subset page, Our World in Data's FAQ and the UN Data terms. For the others, I relied on search results that quote the site's terms, and some of those pages were old. Where a claim comes from a third party it is marked as such. Sites change their terms, so treat each note as a starting point and read the current terms before commercial use. Corrections are welcome.
+
 ## Contents
 
 - [Books and text](#books-and-text)
@@ -80,8 +84,8 @@ Two warnings apply to everything below:
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
 | [Wikimedia Commons](https://commons.wikimedia.org/) | Over 100 million files | Public domain, CC0, CC BY, CC BY-SA | Each file lists its licence and required credit. Trademarks and people's likeness can still be limited |
-| [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection) | Hundreds of thousands of images | CC0 | Only items marked "Open Access". Others stay restricted |
-| [Rijksmuseum](https://www.rijksmuseum.nl/en/rijksstudio) | High-resolution Dutch masters | CC0 for public domain works | Only items marked as such |
+| [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection) | Hundreds of thousands of images | CC0 | Only items with the "OA" icon. Works under copyright are licensed separately |
+| [Rijksmuseum](https://www.rijksmuseum.nl/en/rijksstudio) | High-resolution Dutch masters | CC0 or Public Domain mark. CC BY 4.0 where the museum holds a copyright | Free for commercial use per the museum's data policy. Restrictions are shown on the item page |
 | [National Gallery of Art](https://www.nga.gov/open-access-images.html) | Open access images | CC0 | Only items marked Open Access |
 | [Art Institute of Chicago](https://www.artic.edu/open-access/public-api) | Public domain artworks | CC0 | Only works marked public domain |
 | [Cleveland Museum of Art](https://www.clevelandart.org/open-access) | Open access images | CC0 | Only items marked Open Access |
@@ -89,11 +93,10 @@ Two warnings apply to everything below:
 | [New York Public Library](https://digitalcollections.nypl.org/) | Maps, prints, manuscripts | Public domain items are downloadable | Use the "public domain" filter. Others are restricted |
 | [Flickr Commons](https://www.flickr.com/commons) | Photos from libraries and archives | "No known copyright restrictions" | A statement by the institution, not a guarantee. Privacy and publicity rights remain |
 | [NASA Images](https://images.nasa.gov/) | Space photos and video | Generally not copyrighted in the US | NASA logos have extra rules. Some images are by third parties. Do not imply NASA endorsement |
-| [Wellcome Collection](https://wellcomecollection.org/) | Medical history images | Public domain or CC BY | Check each item. Credit is required for CC BY items |
-| [Paris Musées Collections](https://www.parismuseescollections.paris.fr/en) | Images from Paris museums | CC0 for public domain works | Only items marked open |
-| [SMK Open](https://open.smk.dk/) | National Gallery of Denmark | CC0 for public domain works | Only items marked as such |
-| [Finnish National Gallery](https://www.kansallisgalleria.fi/en/) | Finnish art | CC0 for public domain works | Only items marked open |
-| [Te Papa Collections](https://collections.tepapa.govt.nz/) | Museum of New Zealand | CC BY 4.0 for many items | Credit is required. Some items are restricted |
+| [Wellcome Collection](https://wellcomecollection.org/) | Medical history images | Public domain, CC0 or CC BY | Some digitised works are CC BY-NC, which bars commercial use. Check each item's licence label |
+| [Paris Musées Collections](https://www.parismuseescollections.paris.fr/en) | Images from Paris museums | CC0 for public domain works | Mostly 2D works. Works still in copyright are only offered as low-resolution files |
+| [SMK Open](https://open.smk.dk/) | National Gallery of Denmark | CC0 for public domain works, reported by third parties | Not confirmed on SMK's own pages. Check the licence on each object page |
+| [Finnish National Gallery](https://www.kansallisgalleria.fi/en/) | Finnish art | CC0 for about 12,000 out-of-copyright images, and CC0 collection data | The rest of the collection is not covered. Check each image |
 | [Openverse](https://openverse.org/) | Search engine for open images and audio | A mix, with the licence shown | A search tool, not a host. Use its licence filter to select commercial use |
 
 ## Film and video
@@ -162,12 +165,12 @@ Works of the US federal government are public domain **in the United States** (1
 | [legislation.gov.uk](https://www.legislation.gov.uk/) and [data.gov.uk](https://www.data.gov.uk/) | Open Government Licence | Credit required. The Crown keeps its copyright, so this is not public domain. Some datasets use other licences |
 | [UK National Archives](https://www.nationalarchives.gov.uk/) | Open Government Licence for most government records | Some records are protected or restricted. Check the item |
 | [Open Canada](https://open.canada.ca/) | Open Government Licence - Canada | Credit required. Some datasets differ |
-| [EUR-Lex](https://eur-lex.europa.eu/) | EU law, reuse allowed | Credit the EU. Non-EU parts, such as logos, are not covered |
+| [EUR-Lex](https://eur-lex.europa.eu/) | EU law. Content the EU owns is CC BY 4.0 under Commission Decision 2011/833/EU | Credit required. Third-party material, logos and other trade marks are excluded. Documents from other institutions can differ |
 | [EU Open Data Portal](https://data.europa.eu/) | Mostly CC BY | Terms are per dataset |
-| [Eurostat](https://ec.europa.eu/eurostat) | European statistics, reuse allowed | Credit Eurostat |
+| [Eurostat](https://ec.europa.eu/eurostat) | European statistics. Commercial reuse allowed with credit | Credit and state any changes. Data Eurostat only republishes from other sources is not cleared for commercial use. Documents with their own restrictive notice are excluded |
 | [data.gov.au](https://data.gov.au/) | Mostly CC BY | Terms are per dataset |
 | [New Zealand Open Data](https://data.govt.nz/) | Mostly CC BY | Terms are per dataset |
-| [World Bank Open Data](https://data.worldbank.org/) | CC BY 4.0 | Credit required. A few datasets have third-party terms |
+| [World Bank Open Data](https://data.worldbank.org/) | CC BY 4.0 for the World Bank's own datasets | Credit required and no implied endorsement. Some datasets have third-party or different terms. The bank's other web content and publications are **not** covered, and its general terms allow non-commercial use only |
 | [Our World in Data](https://ourworldindata.org/) | CC BY | Some charts use third-party data with its own terms. Check the source note |
 
 ## Education and reference
@@ -214,8 +217,7 @@ Copyright terms differ by country, so these are the places most likely to hold i
 | Site | Country or region | Licence | Limits to know |
 | --- | --- | --- | --- |
 | [Europeana](https://www.europeana.eu/) | Europe | Per item, with rights statements | Filter to Public Domain Mark or CC0 |
-| [Gallica](https://gallica.bnf.fr/) | France | Free reuse of public domain items | Some items are restricted. Read the item's notice |
-| [Aozora Bunko](https://www.aozora.gr.jp/) | Japan | Japanese texts whose copyright has expired | Japan uses life plus 70 for newer deaths. Texts expired under older rules can still be protected elsewhere |
+| [Aozora Bunko](https://www.aozora.gr.jp/) | Japan | Japanese texts whose copyright has expired in Japan. The site's catalogue data is CC BY 4.0 | Japan moved from life plus 50 to life plus 70 in 2018, and the change was not retroactive. Texts free in Japan can still be protected elsewhere. I could not confirm the site's own statement on commercial use of the texts. The site's work manual is CC BY-NC and is not covered |
 | [Biblioteca Digital Hispánica](https://bibliotecadigital.bne.es/) | Spain | Mixed, with a rights note | Check each item |
 | [Deutsche Digitale Bibliothek](https://www.deutsche-digitale-bibliothek.de/) | Germany | Mixed, with a rights note | Filter by licence |
 | [Faded Page](https://www.fadedpage.com/) | Canada | Public domain in Canada (life plus 50) | Works can still be protected in the US, EU and other countries. **Not worldwide** |
@@ -241,6 +243,8 @@ These are good resources but they fail one of the three rules, so they are not l
 
 | Resource | Why it is left out |
 | --- | --- |
+| Gallica (BnF) | The library's published terms say reuse is free for non-commercial use only. Commercial use of its digitised files needs a licence and a fee. Partner-library items are handled separately |
+| Te Papa (NZ) | Its metadata is CC BY 4.0, but most images are licensed non-commercial or sold for commercial use. Only a limited set of images is downloadable for any use |
 | MIT OpenCourseWare, Khan Academy, CK-12, OpenLearn, Yale Open Courses | Licences are CC BY-NC-SA, which bars commercial use |
 | Coursera (audit), Stanford Online | Free to watch but not licensed for reuse |
 | Open Library, HathiTrust, Great 78 | Many items are lent or restricted by country. HathiTrust's public domain access depends on where you are |
