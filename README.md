@@ -46,7 +46,7 @@ Entries were checked in December 2026 against the site's own terms or, where tho
 - **Confirmed through quoted terms:** most other entries, including the Met, the National Gallery of Art, the Smithsonian, NYPL, PLOS, arXiv, Europeana, DPLA, BHL, EUR-Lex, Eurostat, the World Bank, OpenStax and Copernicus.
 - **Not confirmed:** SMK Open, Kenney and the Caselaw Access Project licences rest on third-party sources. Musopen's current terms page and CourtListener's terms page could not be read. Aozora Bunko's statement on commercial use of its texts could not be found. These are marked in their rows.
 - **Not re-checked one by one:** sites whose licence is built into the project and well documented. These are the other Wikimedia projects, LibriVox, Freesound, OpenStreetMap, Google Fonts, The League of Moveable Type, F-Droid, the Free Software Directory, the Internet Archive, and the Library of Congress and National Archives catalogues.
-- **Parts 2 and 3** were checked the same way. The CK-12, Jamendo, Coursera, HathiTrust, British Pathé, Fontshare, Mixkit and JSTOR notes rest partly on third-party or older sources.
+- **Parts 2 and 3** were checked the same way. The CK-12, Jamendo, Coursera, HathiTrust, British Pathé, Fontshare, Mixkit, JSTOR, BBC Sound Effects, PBS LearningMedia and Libby notes rest partly on third-party or older sources.
 - **US government works** are listed on the strength of US copyright law (17 U.S.C. 105) and were not checked agency by agency.
 
 Sites change their terms, so treat each note as a starting point and read the current terms before commercial use. Corrections are welcome.
@@ -101,6 +101,7 @@ Everything in this part allows commercial use. Read each row's limits: some need
 | [Freesound](https://freesound.org/) | Sound effects | CC0, CC BY and CC BY-NC | Filter to CC0 or CC BY. The NC items cannot be used commercially |
 | [Mutopia Project](https://www.mutopiaproject.org/) | Typeset sheet music | Public domain or Creative Commons licences that allow commercial use, per piece | CC BY and CC BY-SA pieces need credit. CC BY-SA also needs share-alike |
 | [Incompetech](https://incompetech.com/music/royalty-free/) | Royalty-free music by Kevin MacLeod | CC BY 4.0 | Credit Kevin MacLeod and the licence. Tracks tagged Argofox need an extra link. A paid licence removes the credit requirement |
+| [MusicBrainz](https://musicbrainz.org/) | Open music database of artists, releases and recordings | Core data CC0 | Supplementary data (tags, ratings, edit history and live feed) is CC BY-NC-SA 3.0. Commercial licences for that part are sold separately |
 | [IMSLP](https://imslp.org/) | Scanned sheet music | Public domain in Canada (life plus 50) by default | Files that are free only in some countries sit on separate US-only and Canada-only servers. Check each file's copyright note for your country. **Not worldwide** |
 
 ### Images, art and photographs
@@ -128,6 +129,11 @@ Everything in this part allows commercial use. Read each row's limits: some need
 | [US Fish and Wildlife Service Media Library](https://www.fws.gov/library) | Wildlife photos, video and publications | Public domain (US government) | Credit the photographer and the Service where possible. Some photos are by outside photographers; check the credit line. The FWS logo is restricted |
 | [Old Book Illustrations](https://www.oldbookillustrations.com/) | Illustrations scanned from old books | Public domain, with no use restrictions from the site | The site uses 1928 for US status and pre-1890 for the EU, and takes no responsibility for your use. Its own new texts are CC BY-NC-SA |
 | [Openclipart](https://openclipart.org/) | Clip art and vector graphics | CC0 | A few uploads are flagged for containing logos or other protected graphics |
+| [Public Domain Image Archive](https://pdimagearchive.org/) | Over 10,000 curated out-of-copyright images from more than 200 institutions | Public domain, chosen to be reusable anywhere | The site does not guarantee every image is free of every limit. Check each image's rights label |
+| [National Library of Medicine Digital Collections](https://collections.nlm.nih.gov/) | Historical medical books, images and films | Public domain unless marked otherwise | Some items contain third-party material with its own copyright. Credit "Courtesy of the National Library of Medicine" is requested |
+| [NOAA Photo Library](https://photolib.noaa.gov/) | Weather, ocean, wildlife and historical photos | Public domain (US government) | Credit NOAA and the photographer if named. Check captions for the rare restricted photo |
+| [ESA/Hubble](https://esahubble.org/images/) | Hubble Space Telescope images and videos | CC BY 4.0 | Credit "ESA/Hubble". No implied endorsement, and the logo, music and code are excluded. This is separate from ESA's main site, listed in Part 2 |
+| [ESO](https://www.eso.org/public/images/) | European Southern Observatory astronomy images and videos | CC BY 4.0 | Credit ESO and say what you changed, including AI edits. No implied endorsement. Images of identifiable people cannot be used commercially. Music and the logo are excluded |
 | [Openverse](https://openverse.org/) | Search engine for open images and audio | A mix, with the licence shown | A search tool, not a host. Use its commercial-use filter to exclude non-commercial licences |
 
 ### Film and video
@@ -161,6 +167,8 @@ Everything in this part allows commercial use. Read each row's limits: some need
 | [Directory of Open Access Journals](https://doaj.org/) | Open access journals | Mostly CC BY | Some journals use non-commercial licences. Check the licence |
 | [Zenodo](https://zenodo.org/) | Datasets and research output | Set by the uploader. Metadata is CC0 | Filter by licence |
 | [OpenAlex](https://openalex.org/) | Index of hundreds of millions of scholarly works, authors and institutions | CC0 | Metadata only. The papers themselves have their own licences |
+| [Open Food Facts](https://world.openfoodfacts.org/) | Crowd-sourced database of food products and ingredients | Database ODbL. Product photos CC BY-SA 3.0 | Credit and share-alike apply. Photos of packaging can include trademarks and logos |
+| [Gapminder](https://www.gapminder.org/data/) | Global development data and charts | CC BY 4.0 | Credit "FREE TO USE! CC-BY GAPMINDER.ORG" and the original data source. Gapminder's FAQ describes narrower, non-commercial uses for screenshots and exhibitions, so check before commercial use. Underlying indicators have their providers' terms |
 | [CERN Open Data](https://opendata.cern.ch/) | Particle physics datasets | CC0 for data and metadata | Software on the portal has its own licence, often the GPL. Large files |
 | [NASA Open Data](https://data.nasa.gov/) | NASA datasets | Open, US government works | Some data comes from partners with different terms |
 | [NOAA NCEI](https://www.ncei.noaa.gov/) | Weather and climate data | US government works | Credit NOAA. Do not imply endorsement |
@@ -240,6 +248,7 @@ Works of the US federal government are public domain **in the United States** (1
 | [The League of Moveable Type](https://www.theleagueofmoveabletype.com/) | Fonts | SIL OFL | Same as above |
 | [Kenney](https://kenney.nl/assets) | Game assets | CC0, per third-party sources | Not confirmed on Kenney's own pages. Check the licence file in each download |
 | [Poly Haven](https://polyhaven.com/) | 3D models, textures, HDRIs | CC0, confirmed on its licence page | The website and API have separate terms |
+| [ambientCG](https://ambientcg.com/) | PBR materials, textures and HDRIs | CC0 | None. Redistribution of the files is allowed |
 | [OpenGameArt](https://opengameart.org/) | Game art, music and sound | CC0, CC BY, CC BY-SA, OGA-BY or GPL, per asset | Non-commercial licences are not accepted. Credit is needed except for CC0. CC BY-SA and GPL need share-alike |
 | [Noun Project](https://thenounproject.com/) | Icons | Free icons are CC BY 3.0 or public domain, per icon | Credit the creator on CC BY icons. A paid plan or purchase removes the credit requirement |
 | [F-Droid](https://f-droid.org/) | Free software for Android | Open source licences, per app | Each app has its own licence. Some, like the GPL, impose conditions on redistribution |
@@ -300,6 +309,9 @@ You may copy, share and, unless the licence says "ND" (no derivatives), adapt th
 | [PhET Interactive Simulations](https://phet.colorado.edu/) | Science and maths simulations | Older HTML simulations are CC BY 4.0 | PhET says commercial use, including paid YouTube or Teachers Pay Teachers material, needs a licence from the University of Colorado. Keep the PhET logo and credit line |
 | [ESA images and videos](https://www.esa.int/ESA_Multimedia/Images) | European Space Agency media | Many items are CC BY-SA 3.0 IGO | ESA's general terms require written permission for commercial use, which conflicts with the CC licence. Ask ESA before commercial use. Images of people may raise privacy rights |
 | [Google Books](https://books.google.com/) | Millions of scanned books, with full view of public domain ones | Public domain books can be downloaded free | Google asks that its scans be used for personal, non-commercial purposes and that you do not run automated queries. US public domain status may not apply in your country |
+| [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/) | Over 33,000 sound effects from the BBC archive | BBC RemArc licence: personal, educational or research use | Credit the BBC. Commercial use needs a licence, sold through Pro Sound Effects. AI training and data mining are not covered |
+| [iNaturalist](https://www.inaturalist.org/) | Millions of nature photos and observations | Chosen by each user. The default is CC BY-NC | Some users pick CC0 or CC BY, which allow commercial use, and some reserve all rights. Check each photo's licence |
+| [Digital Bodleian](https://digital.bodleian.ox.ac.uk/) | Manuscripts, maps and rare books from Oxford's Bodleian Libraries | Mostly CC BY-NC 4.0 | Items owned by Oxford colleges and others have their own terms. Do not remove credit or attribution data. Commercial use needs a licence from Bodleian Imaging Services |
 
 Some sites in Part 1 also hold non-commercial items, such as Wellcome Collection's CC BY-NC works and the Biodiversity Heritage Library's in-copyright items. Their rows say so.
 
@@ -320,6 +332,9 @@ These are free to access but are copyrighted or lent, not licensed for reuse. Yo
 | [The Online Books Page](https://onlinebooks.library.upenn.edu/) | Index of over 3 million free online books | Free to browse. Its copyright data is CC0 | An index, not a host. Reuse rights depend on each book's host and copyright status |
 | [JSTOR free reading](https://about.jstor.org/oa-and-free/) | Journal articles and books | Free account gives a limited number of online reads every 30 days. JSTOR also hosts some open access and early journal content free to all | JSTOR has announced the free-read limit dropping from 100 to 10 articles per 30 days from September 2026. Not every article is included |
 | [National Film Board of Canada](https://www.nfb.ca/) | Documentaries and animation | About 7,000 films free to stream | Sharing and embedding are allowed. Other uses need NFB permission. Rentals and downloads are paid |
+| [Libby (OverDrive)](https://libbyapp.com/) | Ebooks, audiobooks and magazines from your public library | Free with a library card from a participating library | Loans expire and titles have waiting lists. What is available depends on your library. Libby is used in about 78 countries, and some libraries offer instant digital cards |
+| [PBS LearningMedia](https://www.pbslearningmedia.org/) | Videos and lessons for teachers and students | Free, with a free account for some features | For educational, non-commercial use. Do not copy, edit, repost or sell the content. Mostly aimed at US classrooms |
+| [Poets.org](https://poets.org/) | Poems from the Academy of American Poets, including Poem-a-Day | Free to read | Each poem carries its own copyright and permissions line. Ask that rights holder to reprint |
 
 ## What is left out and why
 
