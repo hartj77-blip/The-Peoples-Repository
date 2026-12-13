@@ -1,16 +1,22 @@
 # The People's Repository
 
-A curated list of websites that host content you can **use for free, use commercially, and use anywhere in the world**: public domain works, CC0 dedications, and openly licensed material, plus the archives that preserve them.
+A curated list of websites that host free content: public domain works, CC0 dedications, openly licensed material, and the archives that preserve them.
+
+Every site is labelled by **what you may do with its content**:
+
+| Label | What it means | Where to find it |
+| --- | --- | --- |
+| **Commercial use allowed** | You may sell it, put it in a product or use it in a business, within the limits noted for each site | [Part 1](#part-1-commercial-use-allowed) |
+| **Non-commercial reuse** | You may copy, share and usually adapt it for personal, educational or research use, but not to make money | [Part 2](#part-2-non-commercial-reuse) |
+| **Free to read, watch or listen** | Free to access, but not licensed for copying or reuse beyond what the law allows, such as fair use or quotation | [Part 3](#part-3-free-to-read-watch-or-listen) |
 
 ## The rules for getting on this list
 
-A site is listed only if the content it hosts is:
+1. **Free.** No payment or subscription. Free accounts and free library loans are allowed and noted.
+2. **Labelled.** Each site is in the part that matches what its licence allows. Where a site mixes licences, it is placed by what most of its content allows, and the exceptions are spelled out.
+3. **Worldwide, or the limit is explained.** Where access or the licence depends on the country you are in, the row says so.
 
-1. **Free.** No payment, subscription or loan period.
-2. **Commercially usable.** You may sell it, put it in a product, or use it in a business.
-3. **Worldwide.** The permission is not limited to one country. Where a site cannot honestly promise that, the limit is written next to it.
-
-Anything with a limit on those three rules appears with the limit spelled out, or is left out. [What was left out](#what-is-left-out-and-why) explains why.
+Sites that fail these rules are listed in [What is left out and why](#what-is-left-out-and-why).
 
 ## Read this first: what "public domain" means
 
@@ -40,30 +46,38 @@ Entries were checked in December 2026 against the site's own terms or, where tho
 - **Confirmed through quoted terms:** most other entries, including the Met, the National Gallery of Art, the Smithsonian, NYPL, PLOS, arXiv, Europeana, DPLA, BHL, EUR-Lex, Eurostat, the World Bank, OpenStax and Copernicus.
 - **Not confirmed:** SMK Open, Kenney and the Caselaw Access Project licences rest on third-party sources. Musopen's current terms page and CourtListener's terms page could not be read. Aozora Bunko's statement on commercial use of its texts could not be found. These are marked in their rows.
 - **Not re-checked one by one:** sites whose licence is built into the project and well documented. These are the other Wikimedia projects, LibriVox, Freesound, OpenStreetMap, Google Fonts, The League of Moveable Type, F-Droid, the Free Software Directory, the Internet Archive, and the Library of Congress and National Archives catalogues.
+- **Parts 2 and 3** were checked the same way. The CK-12, Jamendo, Coursera and HathiTrust notes rest partly on third-party summaries.
 - **US government works** are listed on the strength of US copyright law (17 U.S.C. 105) and were not checked agency by agency.
 
 Sites change their terms, so treat each note as a starting point and read the current terms before commercial use. Corrections are welcome.
 
 ## Contents
 
-- [Books and text](#books-and-text)
-- [Audio and music](#audio-and-music)
-- [Images, art and photographs](#images-art-and-photographs)
-- [Film and video](#film-and-video)
-- [Archives and digital libraries](#archives-and-digital-libraries)
-- [Science and research](#science-and-research)
-- [US government and law](#us-government-and-law)
-- [International government data](#international-government-data)
-- [Education and reference](#education-and-reference)
-- [Maps and geospatial data](#maps-and-geospatial-data)
-- [Fonts, software and design assets](#fonts-software-and-design-assets)
-- [Outside the US and English](#outside-the-us-and-english)
-- [Free with their own terms](#free-with-their-own-terms)
+- [Part 1: Commercial use allowed](#part-1-commercial-use-allowed)
+  - [Books and text](#books-and-text)
+  - [Audio and music](#audio-and-music)
+  - [Images, art and photographs](#images-art-and-photographs)
+  - [Film and video](#film-and-video)
+  - [Archives and digital libraries](#archives-and-digital-libraries)
+  - [Science and research](#science-and-research)
+  - [US government and law](#us-government-and-law)
+  - [International government data](#international-government-data)
+  - [Education and reference](#education-and-reference)
+  - [Maps and geospatial data](#maps-and-geospatial-data)
+  - [Fonts, software and design assets](#fonts-software-and-design-assets)
+  - [Outside the US and English](#outside-the-us-and-english)
+  - [Free with their own terms](#free-with-their-own-terms)
+- [Part 2: Non-commercial reuse](#part-2-non-commercial-reuse)
+- [Part 3: Free to read, watch or listen](#part-3-free-to-read-watch-or-listen)
 - [What is left out and why](#what-is-left-out-and-why)
 - [Related lists](#related-lists)
 - [Contributing](#contributing)
 
-## Books and text
+## Part 1: Commercial use allowed
+
+Everything in this part allows commercial use. Read each row's limits: some need credit, some need you to share adaptations under the same licence, and some sites mix licences.
+
+### Books and text
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -74,7 +88,7 @@ Sites change their terms, so treat each note as a starting point and read the cu
 | [DOAB](https://www.doabooks.org/) | Open access academic books | Open licences, per book | CC BY-NC-ND is the most common licence in the directory, and CC BY covers only about a quarter to a third of books. Filter to CC BY or CC BY-SA for commercial use |
 | [Library of Congress Free to Use and Reuse](https://www.loc.gov/free-to-use/) | Curated sets of public domain items | "No known copyright restrictions" | The Library's statement, not a legal guarantee. Rights for items outside the US can differ |
 
-## Audio and music
+### Audio and music
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -86,7 +100,7 @@ Sites change their terms, so treat each note as a starting point and read the cu
 | [Mutopia Project](https://www.mutopiaproject.org/) | Typeset sheet music | Public domain or Creative Commons licences that allow commercial use, per piece | CC BY and CC BY-SA pieces need credit. CC BY-SA also needs share-alike |
 | [IMSLP](https://imslp.org/) | Scanned sheet music | Public domain in Canada (life plus 50) by default | Files that are free only in some countries sit on separate US-only and Canada-only servers. Check each file's copyright note for your country. **Not worldwide** |
 
-## Images, art and photographs
+### Images, art and photographs
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -106,7 +120,7 @@ Sites change their terms, so treat each note as a starting point and read the cu
 | [Finnish National Gallery](https://www.kansallisgalleria.fi/en/) | Finnish art | CC0 for about 12,000 out-of-copyright images, and CC0 collection data | The rest of the collection is not covered. Check each image |
 | [Openverse](https://openverse.org/) | Search engine for open images and audio | A mix, with the licence shown | A search tool, not a host. Use its commercial-use filter to exclude non-commercial licences |
 
-## Film and video
+### Film and video
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -116,7 +130,7 @@ Sites change their terms, so treat each note as a starting point and read the cu
 | [Wikimedia Commons Video](https://commons.wikimedia.org/wiki/Category:Videos) | Video files | Public domain or open licences | Each file lists its licence |
 | [Blender Studio Films](https://studio.blender.org/films/) | Open movies with source files | CC BY (3.0 for older films, 4.0 for newer ones) | Credit the Blender Foundation. Logos and trademarks are not covered |
 
-## Archives and digital libraries
+### Archives and digital libraries
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -128,7 +142,7 @@ Sites change their terms, so treat each note as a starting point and read the cu
 | [National Archives Catalog (US)](https://catalog.archives.gov/) | US federal records | US government works | Some records contain third-party material |
 | [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/) | Natural history books and illustrations | Public domain items are free for any use. In-copyright items are CC BY-NC-SA. Data is CC0 | Only the public domain items can be used commercially. Check each item's rights note |
 
-## Science and research
+### Science and research
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -141,7 +155,7 @@ Sites change their terms, so treat each note as a starting point and read the cu
 | [NOAA NCEI](https://www.ncei.noaa.gov/) | Weather and climate data | US government works | Credit NOAA. Do not imply endorsement |
 | [arXiv](https://arxiv.org/) | Preprints | Set per paper | The default arXiv licence gives you no reuse rights. Only papers marked CC BY, CC BY-SA or CC0 can be used commercially. Check the licence link on the abstract page |
 
-## US government and law
+### US government and law
 
 Works of the US federal government are public domain **in the United States** (17 U.S.C. 105). Material from contractors, states and third parties on the same sites may be protected. Outside the US, treat them as freely available but cite the source, because other countries may not treat them as public domain.
 
@@ -165,7 +179,7 @@ Works of the US federal government are public domain **in the United States** (1
 | [National Archives](https://www.archives.gov/) | Founding documents and records | Third-party items are noted |
 | [Public.Resource.Org](https://public.resource.org/) | Public legal materials | US courts have split on whether standards incorporated into law are still copyrighted. Get legal advice before reusing those standards commercially |
 
-## International government data
+### International government data
 
 | Site | Licence | Limits to know |
 | --- | --- | --- |
@@ -180,7 +194,7 @@ Works of the US federal government are public domain **in the United States** (1
 | [World Bank Open Data](https://data.worldbank.org/) | CC BY 4.0 for the World Bank's own datasets | Credit required and no implied endorsement. Some datasets have third-party or different terms. The bank's other web content and publications are **not** covered, and its general terms allow non-commercial use only |
 | [Our World in Data](https://ourworldindata.org/) | CC BY | Some charts use third-party data with its own terms. Check the source note |
 
-## Education and reference
+### Education and reference
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -194,7 +208,7 @@ Works of the US federal government are public domain **in the United States** (1
 | [Wiktionary](https://www.wiktionary.org/) and [Wikiquote](https://www.wikiquote.org/) | Dictionary and quotations | CC BY-SA | Share-alike. Quotes can still belong to their authors |
 | [1911 Encyclopaedia Britannica on Wikisource](https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica) | Historic encyclopedia | Public domain | Dated content |
 
-## Maps and geospatial data
+### Maps and geospatial data
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -206,7 +220,7 @@ Works of the US federal government are public domain **in the United States** (1
 | [Library of Congress Maps](https://www.loc.gov/maps/) | Historical maps | Many are public domain | Rights are shown per item |
 | [Perry-Castañeda Library Map Collection](https://maps.lib.utexas.edu/maps/) | Maps, many from US agencies | Most scanned maps are public domain, per the library | The site has been archived since 2021. Maps made by the university follow its own guidelines. The US government may claim copyright abroad for some charts |
 
-## Fonts, software and design assets
+### Fonts, software and design assets
 
 | Site | What it offers | Licence | Limits to know |
 | --- | --- | --- | --- |
@@ -218,7 +232,7 @@ Works of the US federal government are public domain **in the United States** (1
 | [F-Droid](https://f-droid.org/) | Free software for Android | Open source licences, per app | Each app has its own licence. Some, like the GPL, impose conditions on redistribution |
 | [Free Software Directory](https://directory.fsf.org/) | Catalogue of free software | Free software licences | Each program has its own licence |
 
-## Outside the US and English
+### Outside the US and English
 
 Copyright terms differ by country, so these are the places most likely to hold items free in your own country.
 
@@ -232,7 +246,7 @@ Copyright terms differ by country, so these are the places most likely to hold i
 | [Project Gutenberg Australia](https://gutenberg.net.au/) | Australia | Public domain in Australia | The site tells people outside Australia to check their own laws before redistributing. **Not worldwide** |
 | [Wikisource](https://wikisource.org/) | All languages | Per text | Many language editions, each with local rules |
 
-## Free with their own terms
+### Free with their own terms
 
 These sites let you use content free and commercially, but under a **custom licence** and not a standard one. Read the terms before you build on them.
 
@@ -244,30 +258,52 @@ These sites let you use content free and commercially, but under a **custom lice
 | [Font Squirrel](https://www.fontsquirrel.com/) | Fonts | The site says fonts are free for commercial use "as far as we know" and asks you to read each font's licence. Desktop and web-embedding terms can differ |
 | [ccMixter](https://ccmixter.org/) | Remixable music | Mixed licences, some non-commercial |
 
+## Part 2: Non-commercial reuse
+
+You may copy, share and, unless the licence says "ND" (no derivatives), adapt this content for personal, educational or research use. You may not sell it or use it to make money. Most of these use a Creative Commons NC licence. "SA" (share-alike) means an adapted version must keep the same licence.
+
+| Site | What it offers | Licence | Limits to know |
+| --- | --- | --- | --- |
+| [MIT OpenCourseWare](https://ocw.mit.edu/) | Course materials from MIT courses | CC BY-NC-SA 4.0 | Credit MIT and the faculty author. MIT's terms say AI models trained on the content must be released under the same licence. Third-party material and MIT's name and logos are not covered |
+| [Khan Academy](https://www.khanacademy.org/) | Lessons and exercises | CC BY-NC-SA for Khan Academy's own videos and exercises | Some partner content uses other terms. Do not use the Khan Academy name or logo |
+| [OpenLearn](https://www.open.edu/openlearn/) | Nearly 1,000 free courses from the Open University | CC BY-NC-SA 4.0 | Credit the Open University. Third-party images and media in each course are excluded and listed in its acknowledgements |
+| [Open Yale Courses](https://oyc.yale.edu/) | Recorded Yale lectures | CC BY-NC-SA 3.0 | Credit the course and the Open Yale Courses site. Third-party material is excluded |
+| [CK-12](https://www.ck12.org/) | K-12 textbooks and practice | CK-12 Curriculum Materials Licence (replaced its earlier CC BY-NC) | Free for educational use with credit. Adapted versions keep the same licence. Commercial use needs CK-12's permission |
+| [WHO publications](https://www.who.int/publications) | Health reports and guidelines | CC BY-NC-SA 3.0 IGO (since November 2016) | Commercial use needs WHO's permission. Older publications are encouraged for non-commercial education and research but are not under this licence. The ICD classification is CC BY-ND, which allows commercial use but no changes |
+| [Gallica (BnF)](https://gallica.bnf.fr/) | French books, newspapers, maps, prints and manuscripts | Free non-commercial reuse with credit | Credit "Source gallica.bnf.fr / BnF". Commercial use needs a paid licence. Items from partner libraries and in-copyright items follow their own terms |
+| [David Rumsey Map Collection](https://www.davidrumsey.com/) | Historical maps and atlases | CC BY-NC-SA 3.0 | Commercial use needs permission from the collection or Stanford. Some later maps may still be copyrighted |
+| [Te Papa Collections](https://collections.tepapa.govt.nz/) | Museum of New Zealand | Many images CC BY-NC-ND. Metadata CC BY 4.0 | No adaptations of ND images. Commercial use is licensed for a fee. Some images are downloadable for any use; check each item |
+| [Free Music Archive](https://freemusicarchive.org/) | Independent music | Creative Commons, per track | Many tracks are non-commercial, and some are commercial-friendly. The licence on each track page is what counts |
+| [Jamendo Music](https://www.jamendo.com/) | Independent music | Creative Commons, per track (no CC0) | Free streaming and downloads are for personal listening. Use in videos or commercial projects needs a paid licence from Jamendo Licensing |
+
+Some sites in Part 1 also hold non-commercial items, such as Wellcome Collection's CC BY-NC works and the Biodiversity Heritage Library's in-copyright items. Their rows say so.
+
+## Part 3: Free to read, watch or listen
+
+These are free to access but are copyrighted or lent, not licensed for reuse. You can read, watch or listen, and quote within the law, but not republish.
+
+| Site | What it offers | Access | Limits to know |
+| --- | --- | --- | --- |
+| [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) | Peer-reviewed philosophy reference | Free to read online | Authors keep the copyright. PDFs are for paying members. Course readers need the author's permission |
+| [Perseus Digital Library](https://www.perseus.tufts.edu/) | Greek and Latin texts and translations | Free to read | Tufts says its materials are for personal use. Some source files in its GitHub repositories are CC BY-SA, but the licence varies by text |
+| [Open Library](https://openlibrary.org/) | Millions of books | Public domain books need no account. Other books are lent free with an account | Loans are 1 hour or 14 days, up to 10 at a time, and use DRM. Lending is by controlled digital lending, which publishers have challenged in court |
+| [HathiTrust](https://www.hathitrust.org/) | Millions of digitised volumes | Full-view volumes are free to read | Some full-view books can only be opened from a US internet address, because they are public domain only in the US. Public users can download Google-scanned books only a page at a time |
+| [Coursera](https://www.coursera.org/) | University courses | Free preview of the first module of most courses. Financial aid can unlock more | Not licensed for reuse. Coursera replaced its old free audit option in many courses |
+
 ## What is left out and why
 
-These are good resources but they fail one of the three rules, so they are not listed above.
+These are useful but could not be labelled with confidence, are not free, or are tools rather than sources.
 
 | Resource | Why it is left out |
 | --- | --- |
-| Perseus Digital Library | Tufts says its texts and translations are provided for personal use. Some source files in its GitHub repositories are CC BY-SA, but the licence varies by text |
-| Gallica (BnF) | The library's published terms say reuse is free for non-commercial use only. Commercial use of its digitised files needs a licence and a fee. Partner-library items are handled separately |
-| Te Papa (NZ) | Its metadata is CC BY 4.0, but most images are licensed non-commercial or sold for commercial use. Only a limited set of images is downloadable for any use |
-| MIT OpenCourseWare, Khan Academy, CK-12, OpenLearn, Yale Open Courses | Licences are CC BY-NC-SA, which bars commercial use |
-| Coursera (audit), Stanford Online | Free to watch but not licensed for reuse |
-| Open Library, HathiTrust, Great 78 | Many items are lent or restricted by country. HathiTrust's public domain access depends on where you are |
-| arXiv, PMC (full archive) | Most papers have licences that do not allow commercial reuse. See the entries above for the licensed subset |
-| Free Music Archive, Jamendo | Most music uses non-commercial CC licences |
-| Rumsey Map Collection | Images are CC BY-NC-SA |
-| British Pathé | Footage is licensed for a fee |
-| WHO publications | Mostly CC BY-NC-SA |
-| Noun Project (free tier) | Needs credit and has no commercial licence for free users |
-| Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy | Free to read but fully copyrighted |
-| Marxists Internet Archive, Sacred Texts, Online Books Page | Mixed or unclear rights by item. Useful as indexes |
-| Bartleby, Poetry Foundation | Free to read but the site's texts are not cleared for reuse |
+| British Pathé | Free to watch online, but footage is licensed for a fee. Its terms were not checked |
+| Noun Project (free tier) | Its free licence terms were not checked |
+| Internet Encyclopedia of Philosophy, Bartleby, Poetry Foundation | Probably free to read, but their terms were not checked |
+| Marxists Internet Archive, Sacred Texts, Online Books Page | Rights are mixed or unclear by item. Useful as indexes |
+| Great 78 Project | Was the subject of a record-label copyright lawsuit |
 | Archive Team, Wayback Machine | Preserve websites regardless of copyright |
 | Semantic Scholar, Unpaywall | Search tools. They link to papers, which have their own licences |
-| UN Digital Library | UN publications have their own copyright terms |
+| UN Digital Library | UN publications have their own copyright terms, which were not checked |
 
 ## Related lists
 
@@ -286,7 +322,7 @@ Other community-maintained GitHub lists with similar goals. They are worth brows
 
 1. Fork the repository and add your link to the right section.
 2. Use the columns in that section: site, what it offers, licence, limits to know. A row with no limits to explain still needs the licence.
-3. The content must be free, commercially usable and usable worldwide. If it fails one rule but is still useful, put it in "Free with their own terms" or propose it for "What is left out and why", with the reason.
+3. Put the site in the part that matches its licence: Part 1 if commercial use is allowed, Part 2 for non-commercial reuse, Part 3 if it is only free to read, watch or listen. Note any country limits.
 4. Link to the licence or terms page in your pull request so it can be checked.
 5. Dead links are fixed or removed.
 
