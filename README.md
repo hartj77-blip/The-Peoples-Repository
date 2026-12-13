@@ -225,7 +225,7 @@ Works of the US federal government are public domain **in the United States** (1
 | --- | --- | --- | --- |
 | [OpenStreetMap](https://www.openstreetmap.org/) | The world map as data | ODbL | Credit "OpenStreetMap contributors". Share database changes under the same licence |
 | [Natural Earth](https://www.naturalearthdata.com/) | Map datasets | Public domain | No credit needed. Borders show de facto control. Alternative points of view have been offered since 2021 |
-| [GeoNames](https://www.geonames.org/) | Database of over 11 million place names | CC BY 4.0 | Credit GeoNames, for example with a link. Commercial use is allowed |
+| [GeoNames](https://www.geonames.org/) | Worldwide database of place names | CC BY 4.0 | Credit GeoNames, for example with a link. Commercial use is allowed |
 | [USGS Earth Explorer](https://earthexplorer.usgs.gov/) | Satellite and aerial imagery | US government works | Credit USGS. Some data comes from partners |
 | [NASA Earthdata](https://www.earthdata.nasa.gov/) | Earth science data | Open | Terms vary per dataset |
 | [Copernicus Data Space](https://dataspace.copernicus.eu/) | Sentinel satellite data | Free, full and open under EU law, including commercial use | Credit it, for example "Contains modified Copernicus Sentinel data [year]". Data from non-Sentinel missions has its own terms |
