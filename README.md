@@ -46,7 +46,7 @@ Entries were checked in December 2026 against the site's own terms or, where tho
 - **Confirmed through quoted terms:** most other entries, including the Met, the National Gallery of Art, the Smithsonian, NYPL, PLOS, arXiv, Europeana, DPLA, BHL, EUR-Lex, Eurostat, the World Bank, OpenStax and Copernicus.
 - **Not confirmed:** SMK Open, Kenney and the Caselaw Access Project licences rest on third-party sources. Musopen's current terms page and CourtListener's terms page could not be read. Aozora Bunko's statement on commercial use of its texts could not be found. These are marked in their rows.
 - **Not re-checked one by one:** sites whose licence is built into the project and well documented. These are the other Wikimedia projects, LibriVox, Freesound, OpenStreetMap, Google Fonts, The League of Moveable Type, F-Droid, the Free Software Directory, the Internet Archive, and the Library of Congress and National Archives catalogues.
-- **Parts 2 and 3** were checked the same way. The CK-12, Jamendo, Coursera and HathiTrust notes rest partly on third-party summaries.
+- **Parts 2 and 3** were checked the same way. The CK-12, Jamendo, Coursera, HathiTrust and British Pathé notes rest partly on third-party or older sources.
 - **US government works** are listed on the strength of US copyright law (17 U.S.C. 105) and were not checked agency by agency.
 
 Sites change their terms, so treat each note as a starting point and read the current terms before commercial use. Corrections are welcome.
@@ -87,6 +87,8 @@ Everything in this part allows commercial use. Read each row's limits: some need
 | [Wikibooks](https://www.wikibooks.org/) | Open textbooks and manuals | CC BY-SA | Share-alike applies to adapted versions |
 | [DOAB](https://www.doabooks.org/) | Open access academic books | Open licences, per book | CC BY-NC-ND is the most common licence in the directory, and CC BY covers only about a quarter to a third of books. Filter to CC BY or CC BY-SA for commercial use |
 | [Library of Congress Free to Use and Reuse](https://www.loc.gov/free-to-use/) | Curated sets of public domain items | "No known copyright restrictions" | The Library's statement, not a legal guarantee. Rights for items outside the US can differ |
+| [Internet Sacred Text Archive](https://sacred-texts.com/) | Religion, mythology and folklore texts | Most files are US public domain and may be used commercially | A few texts are copyrighted and released for non-commercial use only, and are marked. The site's own introductions, indexes and graphics are copyrighted. Keep attribution notices and link back if possible |
+| [Marxists Internet Archive](https://www.marxists.org/) | Political, historical and philosophical writings | Public domain texts are free for any use. Volunteer-made material is CC BY-SA | Some texts are copyrighted and hosted with permission, and are marked as such. The archive cannot license them. Check each page's notice |
 
 ### Audio and music
 
@@ -229,6 +231,7 @@ Works of the US federal government are public domain **in the United States** (1
 | [Kenney](https://kenney.nl/assets) | Game assets | CC0, per third-party sources | Not confirmed on Kenney's own pages. Check the licence file in each download |
 | [Poly Haven](https://polyhaven.com/) | 3D models, textures, HDRIs | CC0, confirmed on its licence page | The website and API have separate terms |
 | [OpenGameArt](https://opengameart.org/) | Game art, music and sound | CC0, CC BY, CC BY-SA, OGA-BY or GPL, per asset | Non-commercial licences are not accepted. Credit is needed except for CC0. CC BY-SA and GPL need share-alike |
+| [Noun Project](https://thenounproject.com/) | Icons | Free icons are CC BY 3.0 or public domain, per icon | Credit the creator on CC BY icons. A paid plan or purchase removes the credit requirement |
 | [F-Droid](https://f-droid.org/) | Free software for Android | Open source licences, per app | Each app has its own licence. Some, like the GPL, impose conditions on redistribution |
 | [Free Software Directory](https://directory.fsf.org/) | Catalogue of free software | Free software licences | Each program has its own licence |
 
@@ -275,6 +278,7 @@ You may copy, share and, unless the licence says "ND" (no derivatives), adapt th
 | [Te Papa Collections](https://collections.tepapa.govt.nz/) | Museum of New Zealand | Many images CC BY-NC-ND. Metadata CC BY 4.0 | No adaptations of ND images. Commercial use is licensed for a fee. Some images are downloadable for any use; check each item |
 | [Free Music Archive](https://freemusicarchive.org/) | Independent music | Creative Commons, per track | Many tracks are non-commercial, and some are commercial-friendly. The licence on each track page is what counts |
 | [Jamendo Music](https://www.jamendo.com/) | Independent music | Creative Commons, per track (no CC0) | Free streaming and downloads are for personal listening. Use in videos or commercial projects needs a paid licence from Jamendo Licensing |
+| [UN Digital Library](https://digitallibrary.un.org/) | UN documents, resolutions and publications | Free non-commercial use with acknowledgement | Bulk downloading and scraping need the library's approval. UN sales publications have their own permissions rules. Treaty texts are public domain |
 
 Some sites in Part 1 also hold non-commercial items, such as Wellcome Collection's CC BY-NC works and the Biodiversity Heritage Library's in-copyright items. Their rows say so.
 
@@ -286,24 +290,24 @@ These are free to access but are copyrighted or lent, not licensed for reuse. Yo
 | --- | --- | --- | --- |
 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) | Peer-reviewed philosophy reference | Free to read online | Authors keep the copyright. PDFs are for paying members. Course readers need the author's permission |
 | [Perseus Digital Library](https://www.perseus.tufts.edu/) | Greek and Latin texts and translations | Free to read | Tufts says its materials are for personal use. Some source files in its GitHub repositories are CC BY-SA, but the licence varies by text |
+| [Internet Encyclopedia of Philosophy](https://iep.utm.edu/) | Peer-reviewed philosophy reference | Free to read online | Not open source or public domain. Quotes of up to 350 words with credit are allowed. Articles may not be reposted online |
+| [Poetry Foundation](https://www.poetryfoundation.org/) | Poems and poetry articles | Free to read and share | The foundation does not hold the rights to the poems and cannot license commercial use. Ask the rights holder |
 | [Open Library](https://openlibrary.org/) | Millions of books | Public domain books need no account. Other books are lent free with an account | Loans are 1 hour or 14 days, up to 10 at a time, and use DRM. Lending is by controlled digital lending, which publishers have challenged in court |
 | [HathiTrust](https://www.hathitrust.org/) | Millions of digitised volumes | Full-view volumes are free to read | Some full-view books can only be opened from a US internet address, because they are public domain only in the US. Public users can download Google-scanned books only a page at a time |
 | [Coursera](https://www.coursera.org/) | University courses | Free preview of the first module of most courses. Financial aid can unlock more | Not licensed for reuse. Coursera replaced its old free audit option in many courses |
+| [British Pathé](https://www.britishpathe.com/) | About 85,000 historical newsreel films | Free to watch on its site and YouTube, and free to share the YouTube videos | Downloading, editing or reusing footage needs a paid licence |
+| [The Online Books Page](https://onlinebooks.library.upenn.edu/) | Index of over 3 million free online books | Free to browse. Its copyright data is CC0 | An index, not a host. Reuse rights depend on each book's host and copyright status |
 
 ## What is left out and why
 
-These are useful but could not be labelled with confidence, are not free, or are tools rather than sources.
+These are useful but could not be labelled with confidence, or are tools and web archives rather than sources of reusable content.
 
 | Resource | Why it is left out |
 | --- | --- |
-| British Pathé | Free to watch online, but footage is licensed for a fee. Its terms were not checked |
-| Noun Project (free tier) | Its free licence terms were not checked |
-| Internet Encyclopedia of Philosophy, Bartleby, Poetry Foundation | Probably free to read, but their terms were not checked |
-| Marxists Internet Archive, Sacred Texts, Online Books Page | Rights are mixed or unclear by item. Useful as indexes |
-| Great 78 Project | Was the subject of a record-label copyright lawsuit |
+| Bartleby | Reported to have closed in November 2026, and its terms could not be found |
+| Great 78 Project | Record labels sued over it, and the case settled in September 2025 on confidential terms. Many recordings were removed, so what remains and its status are unclear |
 | Archive Team, Wayback Machine | Preserve websites regardless of copyright |
 | Semantic Scholar, Unpaywall | Search tools. They link to papers, which have their own licences |
-| UN Digital Library | UN publications have their own copyright terms, which were not checked |
 
 ## Related lists
 
