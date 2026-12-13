@@ -20,6 +20,7 @@ Contributions are welcome. See [Contributing](#contributing).
 - [Maps and geospatial data](#maps-and-geospatial-data)
 - [Reference and knowledge](#reference-and-knowledge)
 - [Software, fonts and design assets](#software-fonts-and-design-assets)
+- [Related lists](#related-lists)
 - [Contributing](#contributing)
 
 ## Books and text
@@ -268,6 +269,19 @@ US federal government works are generally in the public domain. State and local 
 | [Poly Haven](https://polyhaven.com/) | CC0 3D models, textures and HDRIs |
 | [Blender Foundation Open Movies](https://studio.blender.org/films/) | Open movies and production assets |
 
+## Related lists
+
+Other community-maintained GitHub lists with similar goals. They are worth browsing for sites not covered here.
+
+| Repository | What it offers |
+| --- | --- |
+| [johnjago/awesome-uncopyright](https://github.com/johnjago/awesome-uncopyright) | Curated list of all things public domain |
+| [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0) | Free to use public domain and CC0 licensed assets from across the internet |
+| [ZoranPandovski/awesome-open-science](https://github.com/ZoranPandovski/awesome-open-science) | Resources, data and tools for open access, open data and open science |
+| [unlicense/awesome-unencumbered-software](https://github.com/unlicense/awesome-unencumbered-software) | Registry of public domain software projects |
+| [torrust/awesome-legal-torrent-sources](https://github.com/torrust/awesome-legal-torrent-sources) | Websites distributing legal, public domain and openly licensed content |
+| [nickls/awesome-healthcare-datasets](https://github.com/nickls/awesome-healthcare-datasets) | Public domain healthcare datasets |
+
 ## Contributing
 
 1. Fork the repository and add your link to the right section, in alphabetical order where practical.
@@ -277,4 +291,4 @@ US federal government works are generally in the public domain. State and local 
 
 ## Licence
 
-See [LICENSE](LICENSE). This list is a collection of links. Each linked site has its own terms, and the content belongs to its respective owners or to the public domain.
+See [LICENSE](LICENSE). The lists under [Related lists](#related-lists) are separate projects with their own licences, linked here as references. This list is a collection of links. Each linked site has its own terms, and the content belongs to its respective owners or to the public domain.
